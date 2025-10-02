@@ -1,0 +1,6 @@
+# HSTS 1.0 Known Hosts database for GNU Wget.
+# Edit at your own risk.
+# <hostname>	<port>	<incl. subdomains>	<created>	<max-age>
+h.uguu.se	0	1	1749296068	31536000
+o.uguu.se	0	1	1749295770	31536000
+d.uguu.se	0	1	1749295561	31536000

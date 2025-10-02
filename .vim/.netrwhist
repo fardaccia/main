@@ -1,0 +1,10 @@
+let g:netrw_dirhistmax  =10
+let g:netrw_dirhistcnt =8
+let g:netrw_dirhist_8='/home/leo/EserciziCXX/Histograms_V5'
+let g:netrw_dirhist_7='/home/leo/Specific'
+let g:netrw_dirhist_6='/home/leo/EsercizioC++/Esercizio1'
+let g:netrw_dirhist_5='/home/leo/Esercizio10'
+let g:netrw_dirhist_4='/home/leo/root/cmake/modules'
+let g:netrw_dirhist_3='/home/leo/root/cmake'
+let g:netrw_dirhist_2='/home/leo/root'
+let g:netrw_dirhist_1='/home/leo/root/rootbuild'
